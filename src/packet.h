@@ -20,6 +20,7 @@
 #ifndef _PACKET_H_
 #define _PACKET_H_
 
+long get_pulse(FILE *infile);
 int get_packet(FILE *file, unsigned char **buf);
 
 #endif
